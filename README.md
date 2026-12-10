@@ -6,6 +6,7 @@ Published monthly by **[USLeadList](https://usleadlist.com/)** from the live **[
 
 - **Canonical live page:** https://usleadlist.com/data/inheritance-property-index
 - **Zenodo DOI (all versions):** https://doi.org/10.5281/zenodo.25072715 (`2026-12` edition: https://doi.org/10.5281/zenodo.25072716)
+- **Hugging Face Dataset mirror:** https://huggingface.co/datasets/usleadlist/us-inheritance-property-index
 - **Live probate court directory:** https://usleadlist.com/probate-court-records
 - **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`)
 - **Privacy & scope:** Strictly aggregate state and top-100-county counts plus public government court URLs. Contains zero personal data, zero individual property addresses, and zero lead records.
