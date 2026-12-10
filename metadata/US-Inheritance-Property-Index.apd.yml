@@ -1,0 +1,28 @@
+---
+title: US Inheritance Property Index and Living-Trust Share Dataset
+homepage: https://github.com/usleadlist/us-inheritance-property-index
+category: Economics
+description: Zero-PII aggregate dataset of US inherited-property volume across all 50 states and Washington, DC (1,213,316 trailing 12-month observed records across 24 monthly time-series periods), top 100 US counties with national and state shares, state-level living-trust ownership shares across 1,201,432 records (showing 14.4% nationally and over 50% in Hawaii and California), 4-year March seasonality across all 51 jurisdictions, a 51-jurisdiction US probate court online records directory, and 51-jurisdiction public statutory probate rules citing 313 official government sources.
+keywords: real estate, housing supply, inherited property, probate, living trusts, united states, county data, public records, time series
+temporal: 2025-01/2026-12, updated monthly
+spatial: United States (50 states and Washington, DC)
+access_level: public
+language: en
+license: CC BY 4.0
+organization:
+  - name: USLeadList
+    web: https://usleadlist.com
+sources:
+  - name: GitHub repository with 7 CSV tables, Frictionless datapackage, and Jupyter notebook
+    access_url: https://github.com/usleadlist/us-inheritance-property-index
+  - name: Zenodo permanent archive (DOI 10.5281/zenodo.25072716)
+    access_url: https://doi.org/10.5281/zenodo.25072716
+  - name: Hugging Face Parquet dataset mirror
+    access_url: https://huggingface.co/datasets/usleadlist/us-inheritance-property-index
+  - name: Live monthly CSV and JSON downloads
+    access_url: https://usleadlist.com/data/inheritance-property-index
+references:
+  - title: Live USLeadList Inheritance Property Index
+    reference: https://usleadlist.com/data/inheritance-property-index
+  - title: 50-State US Probate Court Records Directory
+    reference: https://usleadlist.com/probate-court-records

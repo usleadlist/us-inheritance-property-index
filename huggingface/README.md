@@ -39,6 +39,14 @@ configs:
     data_files:
       - split: train
         path: data/us_probate_court_directory.csv
+  - config_name: march_seasonality_summary
+    data_files:
+      - split: train
+        path: data/march_seasonality_summary.csv
+  - config_name: us_state_probate_rules
+    data_files:
+      - split: train
+        path: data/us_state_probate_rules.csv
 ---
 
 # US Inheritance Property Index & Living-Trust Share Dataset
@@ -60,6 +68,8 @@ Open, zero-PII aggregate dataset of US inherited-property volume across all 50 s
 | `top_100_counties` (`data/top_100_counties.csv`) | 100 | Top 100 US counties with monthly, trailing-12-month, national share %, state share %, and all-time observed counts. |
 | `living_trust_share_by_state` (`data/living_trust_share_by_state.csv`) | 51 | Share of observed inherited-home records held in a living trust by state (ranges from `55%` in Hawaii and `53%` in California to `2%` in West Virginia). |
 | `us_probate_court_directory` (`data/us_probate_court_directory.csv`) | 51 | Probate court names, statewide online search availability, and official court portal URLs for all 50 states and DC. |
+| `march_seasonality_summary` (`data/march_seasonality_summary.csv`) | 4 | Four-year March seasonal comparison (`2023` to `2026`) showing `+8%` to `+32%` above 12-month average in all 51/51 jurisdictions. |
+| `us_state_probate_rules` (`data/us_state_probate_rules.csv`) | 51 | Public statutory probate avoidance tools, small-estate thresholds, timelines, and `313` official government source URLs across all 50 states and DC. |
 
 ## Usage
 

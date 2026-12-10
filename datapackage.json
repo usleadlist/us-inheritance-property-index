@@ -68,6 +68,22 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "description": "51-jurisdiction directory of US probate court names, statewide online search availability, and official court portal URLs."
+    },
+    {
+      "name": "march_seasonality_summary",
+      "path": "data/march_seasonality_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Four-year March seasonal summary (2023 to 2026) showing March monthly list counts vs 12-month averages across all 51 US jurisdictions."
+    },
+    {
+      "name": "us_state_probate_rules",
+      "path": "data/us_state_probate_rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "51-jurisdiction public statutory probate summary covering probate avoidance tools, small-estate thresholds, statutory timelines, and 313 official government statute/court source URLs."
     }
   ]
 }
