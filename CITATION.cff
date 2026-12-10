@@ -9,6 +9,7 @@ authors:
     region: "WI"
     country: "US"
 version: "2026-12"
+doi: 10.5281/zenodo.25072716
 date-released: "2026-12-04"
 license: CC-BY-4.0
 url: "https://usleadlist.com/data/inheritance-property-index"

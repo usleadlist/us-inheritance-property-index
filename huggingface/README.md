@@ -46,6 +46,8 @@ configs:
 Open, zero-PII aggregate dataset of US inherited-property volume across all 50 states and Washington, DC (`1,213,316` trailing 12-month observed records, `2026-12` edition), the top 100 US counties, state-level living-trust ownership share (`1,201,432` observed records, Nov 2025 through Oct 2026), and a 51-jurisdiction US probate court records directory.
 
 - **Canonical source:** [USLeadList Inheritance Property Index](https://usleadlist.com/data/inheritance-property-index)
+- **Academic DOI (Zenodo):** [10.5281/zenodo.25072716](https://doi.org/10.5281/zenodo.25072716) ([all versions](https://doi.org/10.5281/zenodo.25072715))
+- **GitHub repository:** [usleadlist/us-inheritance-property-index](https://github.com/usleadlist/us-inheritance-property-index)
 - **Probate court directory:** [USLeadList Probate Court Records Directory](https://usleadlist.com/probate-court-records)
 - **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`)
 
@@ -84,6 +86,7 @@ print(trusts.to_pandas().head(10))
   month     = dec,
   version   = {2026-12},
   publisher = {USLeadList},
+  doi       = {10.5281/zenodo.25072716},
   url       = {https://usleadlist.com/data/inheritance-property-index}
 }
 ```

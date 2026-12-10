@@ -5,6 +5,7 @@ Open, zero-PII aggregate dataset of US inherited-property volume across all 50 s
 Published monthly by **[USLeadList](https://usleadlist.com/)** from the live **[Inheritance Property Index](https://usleadlist.com/data/inheritance-property-index)** (`2026-12` edition, published `2026-12-04`).
 
 - **Canonical live page:** https://usleadlist.com/data/inheritance-property-index
+- **Zenodo DOI (all versions):** https://doi.org/10.5281/zenodo.25072715 (`2026-12` edition: https://doi.org/10.5281/zenodo.25072716)
 - **Live probate court directory:** https://usleadlist.com/probate-court-records
 - **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`)
 - **Privacy & scope:** Strictly aggregate state and top-100-county counts plus public government court URLs. Contains zero personal data, zero individual property addresses, and zero lead records.
@@ -91,6 +92,7 @@ Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. F
   month        = dec,
   version      = {2026-12},
   publisher    = {USLeadList},
+  doi          = {10.5281/zenodo.25072716},
   url          = {https://usleadlist.com/data/inheritance-property-index}
 }
 ```
