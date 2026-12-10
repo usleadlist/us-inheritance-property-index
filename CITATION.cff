@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "US Inheritance Property Index & Living-Trust Share Dataset"
+message: "If you use this dataset in research, journalism, or analysis, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "USLeadList"
+    website: "https://usleadlist.com"
+    city: "Blue Mounds"
+    region: "WI"
+    country: "US"
+version: "2026-12"
+date-released: "2026-12-04"
+license: CC-BY-4.0
+url: "https://usleadlist.com/data/inheritance-property-index"
+keywords:
+  - real estate
+  - inherited property
+  - housing supply
+  - probate
+  - living trusts
+  - united states
+  - county data
+  - estate planning
+abstract: "Monthly state-level and top-100-county aggregate counts of observed inherited-property records across the United States, paired with state-level living-trust ownership shares (n = 1,201,432) and a 51-jurisdiction US probate court records directory. Strictly zero-PII aggregate research data published by USLeadList."

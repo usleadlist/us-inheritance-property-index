@@ -1,0 +1,73 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-inheritance-property-index",
+  "title": "US Inheritance Property Index & Living-Trust Share Dataset",
+  "version": "2026-12",
+  "homepage": "https://usleadlist.com/data/inheritance-property-index",
+  "description": "Zero-PII monthly state-level and top-100-county aggregate counts of observed US inherited-property records, 50-state living-trust ownership shares, and a 51-jurisdiction US probate court public records directory.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "USLeadList",
+      "role": "publisher",
+      "path": "https://usleadlist.com"
+    }
+  ],
+  "keywords": [
+    "real estate",
+    "inherited property",
+    "housing supply",
+    "probate",
+    "living trust",
+    "united states",
+    "county data"
+  ],
+  "resources": [
+    {
+      "name": "states_monthly",
+      "path": "data/states_monthly.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Wide state-level table (50 states + DC) with trailing 12-month volume, MoM change, US share, county count, and 24 monthly columns (2025-01 to 2026-12)."
+    },
+    {
+      "name": "states_monthly_long",
+      "path": "data/states_monthly_long.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Tidy long-format state-month panel (1,224 rows) across 51 jurisdictions and 24 months (2025-01 to 2026-12)."
+    },
+    {
+      "name": "top_100_counties",
+      "path": "data/top_100_counties.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Top 100 US counties by trailing-12-month inherited-property record count, with national and state share percentages."
+    },
+    {
+      "name": "living_trust_share_by_state",
+      "path": "data/living_trust_share_by_state.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Observed share of inherited-property records held in a living trust across all 50 states + DC (n = 1,201,432, Nov 2025 through Oct 2026)."
+    },
+    {
+      "name": "us_probate_court_directory",
+      "path": "data/us_probate_court_directory.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "51-jurisdiction directory of US probate court names, statewide online search availability, and official court portal URLs."
+    }
+  ]
+}

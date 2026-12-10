@@ -1,0 +1,20 @@
+{
+  "title": "US Inheritance Property Index & Living-Trust Share",
+  "id": "usleadlist/us-inheritance-property-index",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "Monthly US inherited-home volume by state & top 100 counties, living-trust share, and probate court directory (zero PII)",
+  "description": "Open, zero-PII aggregate housing dataset published by USLeadList (https://usleadlist.com/data/inheritance-property-index). Includes 24-month state-level time series across all 50 states and DC (1,213,316 trailing 12-month observed records), top 100 US counties, state-by-state living-trust ownership share (n = 1,201,432), and a 51-jurisdiction US probate court online records directory. Free to analyze and cite under CC BY 4.0.",
+  "keywords": [
+    "real estate",
+    "housing",
+    "united states",
+    "economics",
+    "demographics",
+    "public records",
+    "time series"
+  ]
+}

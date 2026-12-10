@@ -1,0 +1,52 @@
+state_code,state,probate_court_name,has_statewide_online_search,online_search_access_summary,primary_portal_name,primary_portal_url,secondary_portal_name,secondary_portal_url,links_checked_date,directory_updated_date
+AK,Alaska,Superior Court,yes,Statewide: the court system's Search Trial Court Cases portal; some records do not appear,Search Trial Court Cases,https://records.courts.alaska.gov/eaccess/home.page,,,2026-11-23,2026-10-22
+AL,Alabama,Probate Court,no,"County by county: no statewide probate search, and Alacourt does not cover probate",,,,,2026-11-23,2026-10-22
+AR,Arkansas,"Circuit Court, Probate Division",yes,Statewide: ARCourts case search,ARCourts case search,https://caseinfo.arcourts.gov/opad,,,2026-11-23,2026-10-22
+AZ,Arizona,Superior Court,yes,Statewide: Public Access to Court Case Information; larger counties also post probate dockets,Public Access to Court Case Information,https://apps.azcourts.gov/publicaccess/,,,2026-11-23,2026-10-22
+CA,California,"Superior Court, Probate Division",no,County by county: each of the 58 superior courts runs its own case portal,,,,,2026-11-23,2026-10-22
+CO,Colorado,District Court; the Denver Probate Court in Denver,no,"No free statewide search: paid vendors carry case data, and documents come from the court",,,,,2026-11-23,2026-10-22
+CT,Connecticut,"Probate Court, by town probate district",yes,"Statewide: Case Lookup, with estates and trusts from January 5, 2011",Case Lookup,https://www.ctprobate.gov/case-lookup,,,2026-11-23,2026-10-22
+DC,District of Columbia,"Superior Court, Probate Division",yes,"Superior Court Case Search covers the Probate Division, with no registration",Superior Court Case Search,https://www.dccourts.gov/superior-court/superior-court-case-search,,,2026-11-23,2026-10-22
+DE,Delaware,Register of Wills,no,County by county: no statewide search reaches estates; ask each Register of Wills,,,,,2026-11-23,2026-10-22
+FL,Florida,"Circuit Court, Probate Division",no,County by county: each clerk's own records site; no free statewide search,,,,,2026-11-23,2026-10-22
+GA,Georgia,Probate Court,no,County by county: no statewide probate search; some courts post their own index or use PeachCourt,,,,,2026-11-23,2026-10-22
+HI,Hawaii,Circuit Court,yes,"Statewide: eCourt Kokua, where estate cases are searchable by case ID",eCourt Kokua,https://www.courts.state.hi.us/legal_references/records/search_court_records,,,2026-11-23,2026-10-22
+IA,Iowa,Iowa District Court,yes,Statewide: Iowa Courts Online Search; Advanced Case Search is paid,Iowa Courts Online Search,https://www.iowacourts.state.ia.us/ESAWebApp/SelectFrame,,,2026-11-23,2026-10-22
+ID,Idaho,"District Court, Magistrate Division",yes,Statewide: iCourt Portal,iCourt Portal,https://icourt.idaho.gov/,,,2026-11-23,2026-10-22
+IL,Illinois,"Circuit Court; a Probate Division where a circuit created one, as in Cook County",yes,Statewide: re:SearchIL with registration; many circuit clerks also run their own lookups,re:SearchIL,https://researchil.tylerhost.net/,,,2026-11-23,2026-10-22
+IN,Indiana,"Circuit or Superior Court, depending on the county",yes,Statewide: MyCase,MyCase,https://public.courts.in.gov/mycase/,,,2026-11-23,2026-10-22
+KS,Kansas,District Court,yes,"Statewide: Kansas District Court CaseSearch, free with no login",Kansas District Court CaseSearch,https://casesearch.kscourts.gov/,,,2026-11-23,2026-10-22
+KY,Kentucky,District Court,no,No free statewide search: CourtNet 2.0 is restricted and paid; ask the circuit court clerk,CourtNet 2.0,https://kcoj.kycourts.net/CourtNet/,,,2026-11-23,2026-10-22
+LA,Louisiana,District Court,no,Parish by parish: succession records are searched through each parish clerk of court,,,,,2026-11-23,2026-10-22
+MA,Massachusetts,Probate and Family Court,yes,"Statewide: MassCourts, with cases from 2000 and documents from 2009",MassCourts,https://www.masscourts.org/eservices/home.page,,,2026-11-23,2026-10-22
+MD,Maryland,Register of Wills and Orphans' Court,yes,"Statewide: Estate Search, with estates from 1998, updated daily",,,,,2026-11-23,2026-10-22
+ME,Maine,Probate Court,yes,Statewide: maineprobate.net covers all 16 county probate courts,maineprobate.net,https://www.maineprobate.net/,,,2026-11-23,2026-10-22
+MI,Michigan,Probate Court,partial_or_paid,"MiCOURT Case Search, for participating courts",MiCOURT Case Search,https://micourt.courts.michigan.gov/case-search/,,,2026-11-23,2026-10-22
+MN,Minnesota,District Court,yes,"Statewide: MCRO, free with no registration; fewer documents for filings before July 1, 2015",MCRO,https://mncourts.gov/access-case-records/mcro,,,2026-11-23,2026-10-22
+MO,Missouri,Probate Division of the Circuit Court,yes,Statewide: Case.net,Case.net,https://www.courts.mo.gov/cnet/welcome.do,,,2026-11-23,2026-10-22
+MS,Mississippi,Chancery Court,partial_or_paid,Paid statewide portal (PAMEC); the free docket covers the appeals courts only,PAMEC,https://courts.ms.gov/mec/mec.php,,,2026-11-23,2026-10-22
+MT,Montana,District Court,yes,"Statewide: District Court Public Access Portal, adding courts one by one",,,,,2026-11-23,2026-10-22
+NC,North Carolina,Clerk of Superior Court,yes,"Statewide: eCourts Portal, which filters for Estates; official copies come from the clerk",eCourts Portal,https://portal-nc.tylertech.cloud/Portal/,,,2026-11-23,2026-10-22
+ND,North Dakota,District Court,yes,"Statewide: Courts Records Inquiry, with a probate case search by county",Courts Records Inquiry,https://publicsearch.ndcourts.gov/,,,2026-11-23,2026-10-22
+NE,Nebraska,County Court,yes,"Statewide: JUSTICE case search, with a fee online and free courthouse kiosks",,,,,2026-11-23,2026-10-22
+NH,New Hampshire,"Circuit Court, Probate Division",yes,Statewide: Case Access Portal for e-filed estates and other case types,,,,,2026-11-23,2026-10-22
+NJ,New Jersey,Surrogate's Court,no,County by county: each county Surrogate's own index or office,,,,,2026-11-23,2026-10-22
+NM,New Mexico,Probate Court for informal matters; District Court for formal and contested ones,no,Case Lookup leaves out county probate courts; their records come from each court,Case Lookup,https://caselookup.nmcourts.gov/,,,2026-11-23,2026-10-22
+NV,Nevada,District Court,no,County by county: no statewide trial court search,,,,,2026-11-23,2026-10-22
+NY,New York,Surrogate's Court,yes,"Statewide: WebSurrogate, with document images from February 19, 2014",WebSurrogate,https://websurrogates.nycourts.gov/Home/Welcome/,,,2026-11-23,2026-10-22
+OH,Ohio,"Court of Common Pleas, Probate Division",no,County by county: each probate court runs its own docket,,,,,2026-11-23,2026-10-22
+OK,Oklahoma,District Court,yes,"Statewide: OSCN, plus On Demand Court Records for the counties OSCN does not carry",OSCN,https://www.oscn.net/dockets/,On Demand Court Records,https://odcr.com/,2026-11-23,2026-10-22
+OR,Oregon,Circuit Court,yes,Statewide: OJD Records and Calendar Search for basic case information; OJCIN OnLine is paid,OJD Records and Calendar Search,https://webportal.courts.oregon.gov/portal,OJCIN OnLine,https://www.courts.oregon.gov/services/online/Pages/ojcin.aspx,2026-11-23,2026-10-22
+PA,Pennsylvania,Register of Wills and the Orphans' Court Division,no,County by county: the UJS Portal has no estate docket; records are at the Register of Wills,,,,,2026-11-23,2026-10-22
+RI,Rhode Island,Probate Court of each city and town,no,Town by town: records come from the clerk of each city or town probate court,,,,,2026-11-23,2026-10-22
+SC,South Carolina,Probate Court,no,County by county: no statewide probate search,,,,,2026-11-23,2026-10-22
+SD,South Dakota,Circuit Court,partial_or_paid,"eCourts with free registration, or the statewide records request form, which carries a fee",eCourts,https://ecourts.sd.gov/,statewide records request form,https://ujs.sd.gov/cases-and-records/court-records-search/,2026-11-23,2026-10-22
+TN,Tennessee,"Chancery Court (clerk and master), unless a local act names another court",no,County by county: no statewide trial court search,,,,,2026-11-23,2026-10-22
+TX,Texas,County-level probate court; a statutory probate court in 12 counties,no,County by county: no free statewide search; re:SearchTX needs a sign-in,,,,,2026-11-23,2026-10-22
+UT,Utah,District Court,partial_or_paid,Paid statewide service (Xchange); public terminals at most district courts,Xchange,https://www.utcourts.gov/en/court-records-publications/records/xchange.html,,,2026-11-23,2026-10-22
+VA,Virginia,Circuit Court,no,Clerk by clerk: wills and estates sit in each circuit court clerk's will books,,,,,2026-11-23,2026-10-22
+VT,Vermont,"Superior Court, Probate Division",yes,Statewide: Vermont Judiciary Public Portal,Vermont Judiciary Public Portal,https://portal.vtcourts.gov/Portal/,,,2026-11-23,2026-10-22
+WA,Washington,Superior Court,yes,"Statewide: Odyssey Portal for 37 superior courts, not King or Pierce County",Odyssey Portal,https://odysseyportal.courts.wa.gov/odyportal,,,2026-11-23,2026-10-22
+WI,Wisconsin,Circuit Court,yes,Statewide: Wisconsin Circuit Court Access (WCCA),Wisconsin Circuit Court Access (WCCA),https://wcca.wicourts.gov/,,,2026-11-23,2026-10-22
+WV,West Virginia,County Commission,no,County by county: wills and fiduciary records are indexed at each county clerk,,,,,2026-11-23,2026-10-22
+WY,Wyoming,District Court,no,"No remote public access: courthouse terminals, the State Law Library or the county clerk",,,,,2026-11-23,2026-10-22
